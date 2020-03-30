@@ -1,4 +1,4 @@
-# Svaraðu eftirfarandi spurningum:
+3. Svaraðu eftirfarandi spurningum:
 
 * Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
 
